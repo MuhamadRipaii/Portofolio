@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Muhamad Ripai</title>
+    <link rel="stylesheet" href="style2.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Ripai<span>Dev</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle">☰</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero reveal">
+        <div class="hero-text">
+            <h1>Hello, I'm <span>Muhamad Ripai</span></h1>
+            <p>Informatics Engineering Student</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about reveal">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am an Informatics Engineering student passionate about web development, 
+            C++ programming, and building modern digital products.
+            I enjoy creating fast, responsive, and visually appealing websites.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills reveal">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Structured, semantic, and SEO-friendly layout building.</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Modern UI/UX, animations, responsiveness, and layout designs.</p>
+            </div>
+            <div class="skill-card">
+                <h3>C++</h3>
+                <p>Strong foundation in OOP, algorithms, and data structures.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects reveal">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <h3>E-Commerce Website</h3>
+                <p>Full online shop layout: homepage, product page, cart page.</p>
+                <a href="https://muhamadripaii.github.io/e-commerce/" class="btn" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-icons">
+
+            <!-- Email -->
+            <div class="icon-box" onclick="window.open('mailto:muhamadpaul32@gmail.com')">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16v16H4z"/>
+                    <path d="M4 4l8 8 8-8"/>
+                </svg>
+                <p>Email</p>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="icon-box" onclick="window.open('https://wa.me/6285693381103')">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 3a9 9 0 0 1 9 9c0 5-4 9-9 9a9 9 0 0 1-4-1l-4 1 1-4a9 9 0 0 1-2-5 9 9 0 0 1 9-9z"/>
+                    <path d="M16 15c-.5.5-2 1-2 1-3-1-5-3-6-6 0 0 .5-1.5 1-2"/>
+                </svg>
+                <p>WhatsApp</p>
+            </div>
+
+            <!-- Instagram -->
+            <div class="icon-box" onclick="window.open('https://instagram.com/trytypai')">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17" cy="7" r="1"/>
+                </svg>
+                <p>Instagram</p>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
